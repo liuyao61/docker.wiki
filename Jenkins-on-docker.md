@@ -6,4 +6,4 @@
 
 2. Start jenkins container
 
-    docker run -d -p 49001:8080 -v $PWD/jenkins:/var/jenkins_home:z -t jenkins
+    docker run -d -p 49001:8080 -v $PWD/jenkins:/var/jenkins_home:z -t --name=jenkins-master jenkins
