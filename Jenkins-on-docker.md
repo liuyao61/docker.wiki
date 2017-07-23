@@ -11,3 +11,8 @@
 
 _Note: -d start container in daemon mode to avoid jenkins log in standard out._
       _--name easy to remember your container's name_
+
+3. SSH to the container to get the master password and follow the instruction in the jenkins via http://localhost:49001
+
+      docker exec -it jerkins-master /bin/bash
+
